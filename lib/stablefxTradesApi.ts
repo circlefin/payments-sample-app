@@ -13,7 +13,7 @@ export interface CreateStableFXQuotePayload {
     amount?: number
     currency: string
   }
-  tenor?: 'instant' | 'hourly' | 'daily'
+  tenor?: 'instant' | 'hourly' | 'daily' | 'custom'
   recipientAddress?: string
 }
 
