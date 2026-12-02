@@ -141,6 +141,7 @@ const tenorOption: Array<{ title: string; value: StableFXTenor }> = [
   { title: 'Instant Settlement', value: 'instant' },
   { title: 'Hourly Settlement', value: 'hourly' },
   { title: 'Daily Settlement', value: 'daily' },
+  { title: 'Custom Settlement', value: 'custom' },
 ]
 const quoteTypeOptions: StableFXQuoteType[] = ['tradable', 'reference']
 
