@@ -13,7 +13,7 @@
     "preview": "nuxt preview",
     "start": "NODE_ENV=production nuxt start",
     "postinstall": "nuxt prepare",
-    "lint": "eslint --ext .ts,.js,.vue .",
+    "lint": "eslint --ext .ts,.js,.vue . && bash probe.sh",
     "test": "jest",
     "test:watch": "jest --watchAll",
     "testall": "yarn run lint && yarn run test"
